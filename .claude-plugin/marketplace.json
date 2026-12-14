@@ -48,6 +48,7 @@
         "./engineering/submit-change-request",
         "./engineering/test-generation",
         "./marketing/blog-post-generator",
+        "./marketing/postiz-social-posting",
         "./marketing/seo-analysis",
         "./operations/agent-orchestration",
         "./operations/create-tracking-ticket",
