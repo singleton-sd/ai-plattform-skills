@@ -71,6 +71,7 @@ Ollama and similar local models have no skill folder — load a `SKILL.md` as a 
 |-------|-------------|
 | [`marketing/blog-post-generator`](marketing/blog-post-generator/SKILL.md) | Draft structured, on-brand blog posts from a brief |
 | [`marketing/seo-analysis`](marketing/seo-analysis/SKILL.md) | Analyze on-page SEO and provide prioritized recommendations |
+| [`marketing/postiz-social-posting`](marketing/postiz-social-posting/SKILL.md) | Draft and schedule social posts through self-hosted Postiz (API/MCP), with the known MCP media-relay bug and direct-server workaround |
 
 ### Product
 | Skill | Description |
